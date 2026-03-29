@@ -1,0 +1,27 @@
+.list{
+    width: 60%;
+    height: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-direction: column;
+    padding-right: 5px;
+    gap: 5px;
+    overflow-y: scroll;
+}
+
+.list::-webkit-scrollbar {
+width: 20px;
+}
+
+.list::-webkit-scrollbar-track {
+border-radius: 4px;
+background-color: ghostwhite;
+border: 2px solid black;
+}
+
+.list::-webkit-scrollbar-thumb {
+background: yellow;
+border-radius: 4px;
+border: 2px solid black;
+}

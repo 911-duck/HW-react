@@ -1,0 +1,11 @@
+.main {
+    height: 100%;
+    flex-grow: 1;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-direction: row;
+    background-color: antiquewhite;
+    border: 2px solid black;
+}
